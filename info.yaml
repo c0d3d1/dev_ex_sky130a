@@ -1,18 +1,17 @@
 library: DEV_EX_SKY130A
 cell: DEV_EX
 # Your name
-author: Anonymous
+author: Devan
 # Your github username
-github: analogicus
+github: c0d3d1
 # Something funny and descriptive
-tagline: The answer is 42
+tagline: One of the current mirrors of all time
 # Your email, if you so wish
-email: anon@anon.com
+email: c0d3d1@gmail.com
 # Your github site, usually <github username>.github.io
-url: analogicus.github.io
+url: c0d3d1.github.io
+
 doc:
-  # Make docs
-  #libraries:
-  #   <library>:
-  #       - <cell>
-  #       - <cell>
+  libraries:
+    DEV_EX_SKY130A:
+      - DEV_EX
